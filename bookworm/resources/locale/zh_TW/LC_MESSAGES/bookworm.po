@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Bookworm 2026.1\n"
 "Report-Msgid-Bugs-To: ibnomer2011@hotmail.com\n"
 "POT-Creation-Date: 2026-07-31 17:00+0000\n"
-"PO-Revision-Date: 2026-08-18 11:38+0800\n"
+"PO-Revision-Date: 2026-12-29 01:15+0800\n"
 "Last-Translator: Peter Dave Hello <hsu@peterdavehello.org>\n"
 "Language-Team: \n"
 "Language: zh_TW\n"
@@ -124,10 +124,9 @@ msgid "Add a comment at the current location"
 msgstr "在目前位置新增註解"
 
 #: bookworm/annotation/__init__.py:94
-#, fuzzy
 #| msgid "&Highlight Selection\tCtrl-H"
 msgid "Highlight Selection\tCtrl-H"
-msgstr "醒目提示選取範圍(&H)\tCtrl-H"
+msgstr "醒目提示選取範圍\tCtrl-H"
 
 #: bookworm/annotation/__init__.py:95
 msgid "Highlight and save selected text."
@@ -478,10 +477,9 @@ msgid "Delete Annotation?"
 msgstr "要刪除標註嗎？"
 
 #: bookworm/annotation/annotation_dialogs.py:521
-#, fuzzy
 #| msgid "Delete Annotation?"
 msgid "Unable to Relocate Annotation"
-msgstr "要刪除標註嗎？"
+msgstr "無法重新定位標註"
 
 #. Translators: title of a dialog that allows the user to edit the tag set of a
 #. comment/highlight
@@ -502,10 +500,9 @@ msgid ""
 msgstr "此註解所屬內容與目前儲存在此位置的檔案不同。"
 
 #: bookworm/annotation/annotation_dialogs.py:601
-#, fuzzy
 #| msgid "Use visual styles to indicate annotations"
 msgid "Unable to Navigate to Annotation"
-msgstr "使用視覺樣式標示標註"
+msgstr "無法跳至標註"
 
 #. Translators: label of a checkbox in a dialog to set export options for
 #. comments/highlights
@@ -1699,10 +1696,9 @@ msgstr "無法擷取內容，可能是電子書已關閉。"
 #. Translators: Reported when the content of a browseable message is copied to
 #. the clipboard.
 #: bookworm/gui/browseable_message.py:264
-#, fuzzy
 #| msgid "Copy to clipboard"
 msgid "Copied to clipboard"
-msgstr "複製到剪貼簿"
+msgstr "已複製到剪貼簿"
 
 #. Translators: The title for the dialog used to present general messages in
 #. browse mode.
@@ -1713,10 +1709,9 @@ msgstr "訊息"
 #. Translators: The label of a button to copy the text of the window to the
 #. clipboard.
 #: bookworm/gui/browseable_message.py:299
-#, fuzzy
 #| msgid "Copy"
 msgid "&Copy"
-msgstr "複製"
+msgstr "複製(&C)"
 
 #. Translators: the title of a group of controls in the search dialog
 #: bookworm/gui/components.py:104
@@ -3010,10 +3005,9 @@ msgstr "支援的文件格式"
 #. Translators: spoken message when the current document does not
 #. support structural navigation
 #: bookworm/gui/book_viewer/navigation.py:140
-#, fuzzy
 #| msgid "Search this document."
 msgid "Not supported in this document."
-msgstr "搜尋此文件。"
+msgstr "此文件不支援結構導覽。"
 
 #: bookworm/gui/book_viewer/render_view.py:88
 #: bookworm/gui/book_viewer/render_view.py:274
@@ -3510,10 +3504,9 @@ msgid "Running OCR, please wait..."
 msgstr "正在執行 OCR，請稍候..."
 
 #: bookworm/ocr/ocr_menu.py:283
-#, fuzzy
 #| msgid "Automatic OCR is enabled"
 msgid "Automatic OCR failed."
-msgstr "已啟用自動 OCR"
+msgstr "自動 OCR 失敗。"
 
 #: bookworm/ocr/ocr_menu.py:353
 msgid "Automatic OCR setup canceled."
@@ -3656,10 +3649,9 @@ msgstr "呼叫百度 OCR API 時發生網路錯誤。"
 
 #: bookworm/ocr_engines/baidu_ocr.py:268 bookworm/ocr_engines/vivo_auth.py:57
 #: bookworm/ocr_engines/vivo_ocr.py:118
-#, fuzzy
 #| msgid "Unknown Author"
 msgid "Unknown API error"
-msgstr "未知作者"
+msgstr "未知的 API 錯誤"
 
 #: bookworm/ocr_engines/baidu_ocr.py:270
 msgid "Baidu OCR failed: "
